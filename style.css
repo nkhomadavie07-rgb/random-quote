@@ -1,0 +1,29 @@
+body{
+    background-color: black;
+    color: lime;
+    font-family: monospace;
+    text-align: center;
+    padding-top: 100px;
+}
+h1{
+    margin-bottom: 40px;
+}
+#quote{
+    font-size: 20px;
+    margin: 30px auto;
+    width: 70px;
+    min-height: 60px;
+
+}
+button{
+    background:lime;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+
+}
+button:hover{
+    background:#00ff88;
+}
